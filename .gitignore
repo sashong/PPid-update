@@ -1,0 +1,6 @@
+# Firebase service account key
+serviceAccountKey.json
+**/serviceAccountKey.json
+
+# Node dependencies
+node_modules/
